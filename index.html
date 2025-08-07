@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html>
+    <head>
+       <link rel="stylesheet" href="index.css">
+       <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Bruno+Ace&family=Smythe&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <div id="container"> 
+            <header> 
+                <p id="big-text"> Jimmy's Dinner </p>
+                <p> The best burgers and pizzas in town. </p>
+            </header>
+            <!--Here is shown a menu-->
+            <div id="menu-section"> </div>
+            <!--Here is rendered a users choice and calculated price-->
+            <div id="order-section" class="bold-text"> 
+                        <div id="order-h"> Your order</div>
+                        <div id="order-rendering"> </div>
+                        <div id="total-price" class="border">
+                                <div> Total Price: </div>
+                                <div>$0</div>
+                        </div>
+                        
+            <!--Here is a complete button-->
+                        <button id="complete-btn" class="bold-text disabled" disabled> Complete order</button>
+            </div>
+            <!--Here will be shown a payment option and order paid-->
+            <div id="card-modal" class="hidden"> 
+                <form id="payment-form"> 
+                    <h5> Enter card details </h3>
+                    <input placeholder="Enter your name" type="text" name="clients-name" id="clients-name"  required>
+                    <input placeholder="Enter card number" type="text" name="card-number" id="card-number" required>
+                    <input placeholder="Enter CVV" type="text" name="cvv" id="cvv" required>
+                    <button id="pay-btn" type="submit"> Pay </button>
+                </form>
+            </div>
+        </div>
+	<script src="index.js"></script> 
+    </body>
+</html>

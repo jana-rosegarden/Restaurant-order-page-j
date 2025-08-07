@@ -1,0 +1,177 @@
+body {
+    margin: 0;
+    font-family: smythe, serif, cursive;
+    background-color: lightgray;
+} 
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+#container{
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: white;
+    height: 100vh;
+}
+
+header {
+    background-image: url(https://www.fleischglueck.de/wp-content/uploads/2021/06/burger_lucki-maurer_fleischglueck_magazin_header.jpg);
+    height: 167px;
+    max-width: 600px;
+    background-size: cover;
+    color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+}
+
+header p{
+    font-size: 22px;
+}
+#big-text {
+    font-size: 39px;
+}
+
+.menu-items {
+    display: flex;
+    margin: 20px;
+    gap: 20px;
+    justify-content: space-between;
+    padding-bottom: 25px;
+    border-bottom: solid 2px #D2D2D2;
+}
+
+.item{
+    margin-bottom: auto;
+}
+.text{
+    flex-grow: 1;
+}
+
+i {
+    font-size: 1.9rem;
+}
+.add-btn{
+    background-color: white;
+    padding: 0.7rem 0.9rem;
+    border: solid 2px #D2D2D2;
+    border-radius: 50%;
+    text-align: center;
+    font-family: sans-serif;
+}
+
+.bold-text{
+    font-weight: bold;
+}
+
+#order-section{
+    display: flex;
+    flex-direction: column;
+    margin: 20px;
+}
+
+#order-info{
+    display: flex;
+    gap: 1rem;
+}
+
+#order-info div{
+    margin-top: 0.1rem;
+}
+
+#order-h{
+    text-align: center;
+    font-size: larger;
+    margin-bottom: 2rem;
+}
+
+.border{
+    margin-top: 0.8rem;
+    border-top: solid 2px #393333;
+}
+
+#complete-btn{
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding: 1rem;
+    border: none;
+    margin-top: 1.5rem;
+}
+
+.disabled{
+    background-color: #aba7a7;
+}
+.activ{
+    background-color: #16DB99;
+}
+.remove-btn{
+    flex-grow: 1;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #858282;
+    font-size: smaller;
+    font-weight: 400;
+}
+
+#total-price{
+    display: flex;
+    justify-content: space-between;
+}
+
+
+#card-modal form{
+    background-color: white;
+    max-width: 524px;
+    display: flex;
+    flex-direction: column;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding: 1rem;
+    margin: auto;
+    text-align: center;
+    box-shadow: 0px 0px 120px rgb(83, 81, 81) ;
+    position: fixed;
+    top: 220px;
+    left: 40px;
+    right: 40px;
+    border-radius: 3.89px;
+}
+
+form input, form button{
+    margin-top: 1rem;
+    padding: 0.8rem;
+    border-radius: 3.89px;
+}
+
+form input{
+    border: solid #757575 1.89px;
+}
+
+form button{
+    color: white;
+    background-color: #16DB99;
+    font-weight: bolder;
+    border: none;
+    margin-top: 2rem;
+}
+
+form h5{
+    margin-top: 1.6rem;
+    margin-bottom: 1.6rem;
+}
+
+.hidden{
+    display: none;
+}
+
+.visible{
+    display: block;
+}
+.green-block{
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: #ECFDF5;
+    text-align: center;
+    color: #065F46;
+    padding: 1.5rem;
+}
